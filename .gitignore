@@ -1,0 +1,34 @@
+# ---------------------------------
+# Environment / secrets
+# ---------------------------------
+.env
+
+# ---------------------------------
+# Python
+# ---------------------------------
+__pycache__/
+
+# ---------------------------------
+# Virtual environment
+# ---------------------------------
+venv/
+
+# ---------------------------------
+# Project-generated data / outputs
+# (these are created at runtime, not source code)
+# ---------------------------------
+cache/
+outputs/
+metadata/vendor_metadata.json
+data/dataset_metadata.json
+data/aider_database.json
+data/clean.py
+geo_coverage.json
+test.json
+testing_results/
+queries.py
+
+# ---------------------------------
+# Logs
+# ---------------------------------
+*.log
